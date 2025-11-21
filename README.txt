@@ -1,0 +1,1 @@
+OSINT PRO UPGRADE package. Run bot.py. Set TELEGRAM_TOKEN and ADMIN_ID.
